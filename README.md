@@ -13,3 +13,5 @@ food-delivery-cancellation-analysis/
 │   └── cancellation_analysis.sql
 └── dashboard/
     └── dashboard_preview.png
+    <img width="1006" height="797" alt="image" src="https://github.com/user-attachments/assets/80fb2be8-f8cd-4406-85c1-32efcd7775dc" />
+
